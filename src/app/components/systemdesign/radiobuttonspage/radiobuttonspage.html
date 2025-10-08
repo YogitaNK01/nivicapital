@@ -1,0 +1,29 @@
+  <div class="card m-5">
+            <div class="card-header">
+              Radiobuttons
+            </div>
+            <div class="card-body">
+              <div class="row m-5 text-center">
+                <div class="col d-flex flex-wrap justify-content-center gap-4">
+
+                  <app-radiobuttons name="optionsGroup1" [checked]="checkselectedOption === 'option1'"
+                    (checkedChange)="checkselectedOption = 'option1'" label="Default">
+                  </app-radiobuttons>
+
+                  <!-- Checked -->
+                  <app-radiobuttons name="optionsGroup2" [checked]="checkselectedOption === 'option2'"
+                    (checkedChange)="checkselectedOption = 'option2'" label="Checked">
+                  </app-radiobuttons>
+
+                  <!-- Disabled -->
+                  <app-radiobuttons name="optionsGroup3" [checked]="false" [disabled]="true" label="Disabled Option">
+                  </app-radiobuttons>
+
+                  <!-- Checked + Disabled -->
+                  <app-radiobuttons name="optionsGroup4" [checked]="true" [disabled]="true"
+                    label="Disabled Checked Option">
+                  </app-radiobuttons>
+                </div>
+              </div>
+            </div>
+          </div>

@@ -1,0 +1,65 @@
+<div class="card  mb-4">
+            <div class="card-header">
+              Input Field
+            </div>
+            <div class="card-body">
+              <div class="row mb-4 text-center">
+
+                <div class="col-12 col-md-4 mb-4">
+
+                  <div class="card shadow-sm p-3 mb-3">
+
+                    <!-- Basic Input -->
+                    <app-inputfield label="Input Label" placeholder="Input" helpText="Help text">
+                    </app-inputfield>
+                  </div>
+
+
+                  <div class="card shadow-sm p-3 mb-3">
+                    <!-- Search Input -->
+                    <app-inputfield label="Input Label" placeholder="Search..." helpText="Help text"
+                      [showSearch]="true">
+                    </app-inputfield>
+                  </div>
+
+                </div>
+
+                <div class="col-12 col-md-4 mb-4">
+                  <div class="card shadow-sm p-3 mb-3">
+
+                    <!-- Basic Input -->
+                    <app-inputfield label="Input Label" placeholder="Input" helpText="Help text" [showInfo]="true">
+                    </app-inputfield>
+                  </div>
+
+
+                  <div class="card shadow-sm p-3 mb-3">
+                    <!-- password Input -->
+                    <!-- <app-inputfield label="Input Label" type="password" placeholder="password" helpText="Help text" >
+              </app-inputfield> -->
+
+                    <app-inputfield label="Password" type="password" placeholder="Enter password"
+                      helpText="Click eye to show/hide">
+                    </app-inputfield>
+                  </div>
+                </div>
+
+                <div class="col-12 col-md-4 mb-4 mb-3">
+                  <div class="card shadow-sm p-3 mb-3">
+
+                    <!-- success Input -->
+                    <app-inputfield label="Input Label" placeholder="Input" state="success" helpText="Help text">
+                    </app-inputfield>
+                  </div>
+
+
+                  <div class="card shadow-sm p-3 mb-3">
+                    <!-- error Input -->
+                    <app-inputfield label="Input Label" placeholder="input" state="error" helpText="Help text">
+                    </app-inputfield>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+            </div>

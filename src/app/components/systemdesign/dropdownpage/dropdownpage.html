@@ -1,0 +1,50 @@
+<div class="card  m-5">
+            <div class="card-header">
+              Dropdown
+            </div>
+            <div class="card-body">
+              <div class="row m-5 text-center">
+
+                <div class=" d-flex">
+
+                  <div class="col card shadow-sm p-3 m-3">
+
+                    <!-- Basic dropdown -->
+                    <app-dropdown [options]="myOptions" [(selectedValue)]="selectedOption" placeholder="Dropdown"
+                      (selectedValueChange)="onSelectionChange($event)">
+                    </app-dropdown>
+
+
+                  </div>
+
+
+                  <div class="col card shadow-sm p-3 m-3">
+
+                    <app-dropdown [options]="myOptions2" [(selectedValue)]="selectedOption2" placeholder="All"
+                      (selectedValueChange)="onSelectionChange2($event)">
+                    </app-dropdown>
+                  </div>
+
+                  <div class="col card shadow-sm p-3 m-3">
+                    <!-- Search Input -->
+                    <app-dropdown [options]="largeOptions" [(selectedValue)]="selectedOption3" placeholder=""
+                      [searchable]="true" (selectedValueChange)="onSelectionChange3($event)">
+                    </app-dropdown>
+                  </div>
+
+                  <div class="col card shadow-sm p-3 m-3">
+
+                    <!-- Basic Input -->
+                    <app-dropdown [options]="largeOptionsdata" [(selectedValue)]="selectedOption4" placeholder=""
+                      [searchable]="true" (selectedValueChange)="onSelectionChange4($event)">
+                    </app-dropdown>
+                  </div>
+
+                </div>
+
+
+
+              </div>
+            </div>
+            </div>
+            

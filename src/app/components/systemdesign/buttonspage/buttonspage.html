@@ -1,0 +1,40 @@
+<div class="container-fluid p-4">
+    <div class="card m-5">
+        <div class="card-header">
+            Buttons
+        </div>
+        <div class="card-body">
+            <div class="row m-4 text-center">
+                <div class="col d-flex flex-wrap justify-content-center gap-4">
+                    <app-buttons label="Primary" color="primary" class="customClass primary"></app-buttons>
+                    <app-buttons label="Secondary" color="secondary" class="customClass secondary"></app-buttons>
+                    <app-buttons label="Info" color="info" class="customClass info"></app-buttons>
+                    <app-buttons label="Warning" color="warning" class="customClass warning"></app-buttons>
+                    <app-buttons label="Success" color="success" class="customClass success"></app-buttons>
+                    <app-buttons label="error" color="error" class="customClass error"></app-buttons>
+                </div>
+            </div>
+
+            <div class="row m-5 text-center">
+                <div class="col d-flex flex-wrap justify-content-center gap-2">
+                   
+                    <app-buttons label="Search" class="customClass primary"></app-buttons>
+                    <button class="btn btn-sidebar">
+                        <img src="/assets/images/icons/logout.svg" alt="Logout">
+                    </button>
+                    <app-buttons label="Edit" class="btn btn-icon edit" [outline]="true">
+                        <img src="/assets/images/icons/edit.svg" alt="edit">
+
+                    </app-buttons>
+                    <app-buttons label="Download CIF" class="btn btn-icon primary btn-label">
+                        <img src="/assets/images/icons/import.svg" alt="Download">
+
+                    </app-buttons>
+
+                </div>
+            </div>
+        </div>
+
+
+    </div>
+</div>

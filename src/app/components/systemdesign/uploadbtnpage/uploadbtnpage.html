@@ -1,0 +1,50 @@
+
+
+
+<div class="card  m-5">
+            <div class="card-header">
+              Upload Buttons
+            </div>
+            <div class="card-body">
+              <div class="row m-3 ">
+
+                <div class=" d-flex">
+
+                  <div class="col  p-3 m-3">
+
+                     <!-- Example 1: Basic upload -->
+                    <app-uploadbtn [config]="basicConfig" (fileChange)="onFileChange($event, 'upload1')">
+                    </app-uploadbtn>
+
+
+                  </div>
+
+
+                  <div class="col  p-3 m-3">
+
+                     <!-- Example 2: With custom config -->
+                    <app-uploadbtn [config]="customConfig" (fileChange)="onFileChange($event, 'upload2')">
+                    </app-uploadbtn>
+                  </div>
+
+                  <div class="col  p-3 m-3">
+                    <!-- Example 3: Disabled state -->
+                    <app-uploadbtn [config]="basicConfig" [disabled]="true">
+                    </app-uploadbtn>
+                  </div>
+
+                  <div class="col  p-3 m-3">
+
+                     <!-- Example 4: Different file types -->
+                    <app-uploadbtn [config]="pdfConfig" (fileChange)="onFileChange($event, 'upload5')">
+                    </app-uploadbtn>
+                  </div>
+
+                </div>
+
+
+
+              </div>
+            </div>
+            </div>
+            

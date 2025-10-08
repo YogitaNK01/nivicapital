@@ -1,0 +1,33 @@
+<div class="card m-5">
+    <div class="card-header">
+        Checkbox
+    </div>
+    <div class="card-body">
+        <div class="row m-5 text-center">
+            <div class="col d-flex flex-wrap justify-content-center gap-4">
+                <app-checkbox [checked]="isCheckedDefault" [disabled]="false" [indeterminate]="false" label="Default"
+                    (checkedChange)="onCheckboxChange($event, 'Default')">
+                </app-checkbox>
+
+                <app-checkbox [checked]="isCheckedChecked" [disabled]="false" [indeterminate]="false" label="Checked"
+                    (checkedChange)="onCheckboxChange($event, 'Checked')">
+                </app-checkbox>
+
+                <app-checkbox [checked]="false" [indeterminate]="true" [disabled]="false" label="Indeterminate checkbox"
+                    (checkedChange)="onCheckboxChange($event, 'Indeterminate')">
+                </app-checkbox>
+
+                <app-checkbox [checked]="false" [disabled]="true" [indeterminate]="false" label="Disabled"
+                    (checkedChange)="onCheckboxChange($event, 'Disabled')">
+                </app-checkbox>
+
+                <app-checkbox [checked]="true" [disabled]="true" [indeterminate]="false" label="Checked Disabled"
+                    (checkedChange)="onCheckboxChange($event, 'Checked Disabled')">
+                </app-checkbox>
+
+            </div>
+        </div>
+
+    </div>
+
+</div>

@@ -1,0 +1,77 @@
+<div class="card m-5">
+  <div class="card-header">
+    Charts
+  </div>
+  <div class="card-body">
+    <div class="row m-4 text-center">
+
+      <div class=" d-flex justify-content-center">
+
+
+        <div class="charts-grid">
+          <!-- Chart 1: Simple Donut Chart -->
+          <app-charts [title]="'Donut Chart'" [data]="chartData1"></app-charts>
+
+          <!-- Chart 2: Donut Chart with Center Value -->
+          <app-charts [title]="'small Chart'" [data]="chartData2" [width]="300" [height]="300" [radius]="50"
+            [innerRadius]="10" [centerX]="100" [centerY]="100"></app-charts>
+
+          <!-- Chart 3: Another Example -->
+          <app-charts [title]="'Large Chart*'" [data]="chartData3" [width]="290" [height]="290" [radius]="80"
+            [innerRadius]="50" [centerX]="100" [centerY]="100"></app-charts>
+
+          <!-- Chart 4: With Different Data -->
+          <app-charts [title]="'Donut Chart'" [data]="chartData4" [showValue]="true"
+            [centerValue]="'$9,999.99'"></app-charts>
+        </div>
+      </div>
+    </div>
+
+    <div class="row m-4 text-center">
+
+      <div class=" d-flex p-3 justify-content-center">
+
+        <div class="charts-grid">
+          <app-barcharts [title]="'Column chart'" [labels]="monthLabels" [datasets]="barDatasets" [width]="400"
+            [height]="250"></app-barcharts>
+
+             <app-barcharts [title]="'Column chart'" [singleBarMultiDataset]="true" [labels]="monthLabels" [datasets]="barDatasets" [width]="400"
+            [height]="250"></app-barcharts>
+
+          <app-barcharts [title]="'Horizontal Chart'" [labels]="['Jan', 'Feb', 'Mar', 'Apr']" [datasets]="barDatasets"
+            [horizontal]="true" [barWidth]="30" [singleBarMultiDataset]="true" [width]="400"
+            [height]="250"></app-barcharts>
+
+          <!-- Horizontal, single bar with multiple dataset stacked -->
+          <app-barcharts [title]="'Horizontal Chart'" [labels]="['Jan','Feb','Mar']" [datasets]="barDatasets"
+            [width]="400"[height]="250" [horizontal]="true" [barWidth]="30"></app-barcharts>
+
+        </div>
+      </div>
+    </div>
+
+    <div class="row m-4 p-3 text-center">
+
+      <div class=" d-flex p-3  justify-content-center">
+        <div class="charts-grid d-flex">
+          <app-areacharts [title]="'Weekly Disbursement'" [labels]="weekLabelsarea"
+            [datasets]="areaDatasets" [width]="400" [height]="250"></app-areacharts>
+
+          <app-areacharts [title]="'Weekly Disbursement'" [labels]="weekLabelsarea" [datasets]="areaDatasetsarea"
+            [type]="'area'" [fillOpacity]="0.6" [width]="400" [height]="250">
+          </app-areacharts>
+
+          <!-- Chart 2: Simple Line Chart (like image 2, left) -->
+          <app-areacharts [title]="'Line Chart'" [labels]="lineLabels" [datasets]="lineDatasets" [type]="'line'"
+            [showFill]="false" [strokeWidth]="2" [width]="400" [height]="250">
+          </app-areacharts>
+
+          <!-- Chart 3: Overlay/Wave Chart (like image 2, right) -->
+          <app-areacharts [title]="'Line Chart'" [labels]="overlayLabels" [datasets]="overlayDatasets"
+            [type]="'overlay'" [showFill]="false" [strokeWidth]="2.5" [width]="400" [height]="250">
+          </app-areacharts>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,79 @@
+<div class="container-fluid login-page">
+  <div class="login-form">
+
+    <div class="companyinfo text-center">
+  <!-- Logo -->
+    <div class="logoimg">
+      <img class="logoimg" src="/assets/images/login/logo.png" alt="Logo" >
+    </div>
+<div  >
+ <p class="welcomemsg">Welcome Chirag</p>
+
+    <p class=" text-muted msg">Please sign in to continue</p> 
+</div>
+   
+</div>
+  
+
+    <!-- Form -->
+    <form class="loginformclass" #loginForm="ngForm" (ngSubmit)="onSubmit(loginForm)">
+      <!-- Username -->
+      <div class="formgroup mb-18">
+       
+          <label for="username" class="form-label">User ID</label>
+      <input
+        type="text"
+        id="username"
+        name="username"
+        class="form-control form-control-input"
+        required
+        [(ngModel)]="loginData.username"
+        #username="ngModel"
+      />
+      <!-- <div class="text-danger small" *ngIf="username.invalid && username.touched">
+        Username is required
+      </div> -->
+      </div>
+
+      <!-- Password -->
+      <div class="formgroup mb-31">
+      
+         <label for="password" class="form-label">Password</label>
+      <input
+        type="password"
+        id="password"
+        name="password"
+        class="form-control form-control-input"
+        required
+        minlength="4"
+        [(ngModel)]="loginData.password"
+        #password="ngModel"
+      />
+      <!-- <div class="text-danger small" *ngIf="password.invalid && password.touched">
+        Password is required (min 4 chars)
+      </div> -->
+      </div>
+
+      <div class="form-check mb-31">
+      <input
+        type="checkbox"
+        id="rememberMe"
+        name="rememberMe"
+        class="form-check-input"
+        [(ngModel)]="loginData.rememberMe"
+      />
+      <label class="form-check-label" for="rememberMe">Remember password?</label>
+    </div>
+
+    <!-- Submit -->
+    
+    <app-buttons ngSkipHydration customClass="btn-lg btn-full" type="submit" class="btn button" [outline]="false" label="Sign In" ></app-buttons>
+   
+    <!-- Forgot Password -->
+    <div class="text-center mt-3">
+      <a href="#">Forgot Password?</a>
+    </div>
+    </form>
+  </div>
+</div>
+                
